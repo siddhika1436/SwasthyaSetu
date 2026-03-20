@@ -1,0 +1,6 @@
+.env
+**/.env
+venv/
+myenv/
+**/venv/
+**/myenv/
